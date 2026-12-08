@@ -1,6 +1,6 @@
 {
- "versao": 1,
- "_obs": "Fontes das bases oficiais. 'wfs' é consultado na hora para a área do CAR; 'zip' é baixado inteiro uma vez por mês e guardado só o recorte do MATOPIBA.",
+ "versao": 2,
+ "_obs": "Fontes das bases oficiais. 'wfs' e 'arcgis' são consultados na hora só na área do CAR e guardados para uso sem internet; 'zip' é baixado inteiro uma vez por mês (recorte do MATOPIBA). A versão publicada no repositório de instaladores substitui esta se tiver 'versao' maior.",
  "recorte": [
   -51.2,
   -18.6,
@@ -11,7 +11,7 @@
   {
    "tabela": "bioma",
    "rotulo": "Biomas (IBGE 1:250 mil)",
-   "zip": "https://geoftp.ibge.gov.br/informacoes_ambientais/estudos_ambientais/biomas/vetores/Biomas_250mil.zip"
+   "arcgis": "https://pamgia.ibama.gov.br/server/rest/services/01_Publicacoes_Bases/biomas_ibge_250k_2019/FeatureServer"
   },
   {
    "tabela": "prodes_amazonia",
@@ -52,38 +52,42 @@
   {
    "tabela": "embargos_ibama",
    "rotulo": "Embargos IBAMA",
-   "zip": "https://pamgia.ibama.gov.br/geoservicos/arquivos/adm_embargo_ibama_a.shp.zip"
+   "arcgis": "https://pamgia.ibama.gov.br/server/rest/services/01_Publicacoes_Bases/adm_embargos_ibama_a/FeatureServer"
   },
   {
    "tabela": "embargos_icmbio",
    "rotulo": "Embargos ICMBio",
-   "zip": "https://www.gov.br/icmbio/pt-br/assuntos/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/embargos_icmbio.zip"
+   "arcgis": "https://pamgia.ibama.gov.br/server/rest/services/01_Publicacoes_Bases/adm_embargo_icmbio_a/FeatureServer"
   },
   {
    "tabela": "terras_indigenas",
    "rotulo": "Terras Indígenas (FUNAI)",
-   "wfs": "https://geoserver.funai.gov.br/geoserver/Funai/ows",
-   "camada": "Funai:tis_poligonais"
+   "arcgis": "https://pamgia.ibama.gov.br/server/rest/services/01_Publicacoes_Bases/lim_terra_indigena_a/FeatureServer"
   },
   {
    "tabela": "unidades_conservacao",
-   "rotulo": "Unidades de Conservação (CNUC/MMA)",
-   "zip": "https://dados.mma.gov.br/dataset/unidadesdeconservacao/resource/limites_ucs.zip"
+   "rotulo": "Unidades de Conservação federais",
+   "arcgis": "https://pamgia.ibama.gov.br/server/rest/services/01_Publicacoes_Bases/lim_unidade_conservacao_a/FeatureServer"
+  },
+  {
+   "tabela": "unidades_conservacao_estaduais",
+   "rotulo": "Unidades de Conservação estaduais",
+   "arcgis": "https://pamgia.ibama.gov.br/server/rest/services/01_Publicacoes_Bases/lim_unidade_conservacao_est_a/FeatureServer"
   },
   {
    "tabela": "quilombolas",
    "rotulo": "Territórios Quilombolas (INCRA)",
-   "zip": "https://certificacao.incra.gov.br/csv_shp/zip/%C3%81reas%20de%20Quilombolas.zip"
+   "arcgis": "https://pamgia.ibama.gov.br/server/rest/services/BasesSincronizadas/lim_quilombos_incra_a/FeatureServer/0"
   },
   {
    "tabela": "assentamentos",
    "rotulo": "Assentamentos (INCRA)",
-   "zip": "https://certificacao.incra.gov.br/csv_shp/zip/Assentamento%20Brasil.zip"
+   "arcgis": "https://pamgia.ibama.gov.br/server/rest/services/01_Publicacoes_Bases/assentamentos_incra/FeatureServer"
   },
   {
-   "tabela": "florestas_publicas",
-   "rotulo": "Florestas Públicas (CNFP/SFB)",
-   "zip": "https://www.gov.br/florestal/pt-br/assuntos/cadastro-nacional-de-florestas-publicas/cnfp_2022.zip"
+   "tabela": "florestas_publicas_nao_destinadas",
+   "rotulo": "Florestas Públicas não destinadas (CNFP/SFB)",
+   "arcgis": "https://pamgia.ibama.gov.br/server/rest/services/01_Publicacoes_Bases/lim_area_nao_destinada_a/FeatureServer"
   }
  ]
 }
