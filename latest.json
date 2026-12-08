@@ -1,15 +1,15 @@
 {
- "version": "0.2.5",
- "notes": "Salvar sem janela: com a fazenda aberta, a proposta vai para Propostas e os arquivos avulsos para Exportados. Perguntas aparecem na pr\u00f3pria tela. Se a janela de escolher pasta do sistema n\u00e3o abrir, usa Documentos/Editor de Glebas.",
- "pub_date": "2026-12-08T21:52:36Z",
+ "version": "0.2.6",
+ "notes": "Glebas sobrepostas s\u00e3o corrigidas sozinhas ao salvar (a gleba de baixo perde o peda\u00e7o que j\u00e1 \u00e9 de outra). PRODES: bot\u00e3o 'escolher anos' em cada camada para marcar quais anos entram no corte.",
+ "pub_date": "2026-12-08T22:07:59Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2llTGxTQmFHMnVsYi9jWXkyUFUyZnNMeDE1b21adGY3b25uOHNWYmcrazU4aHVuYTQ4Y2w1NWQwUXQvcEZpOFBCZjc4ZEk3anQ1Nm5WWmNLajZDUHE1YVZyamdPT0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzY2NzU2CWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjIuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjUKVWlCc21YSzBleTc2RGl1bGtLTG96VU14M2Q5alNlZFIxZjV5ZEplSzR0VXFtQ2VjVlBIWGNUWXAyTjJjcjk1SXpKUlZzOVZPbDRFSjlIN2hSSTVSREE9PQo=",
-   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.2.5_Windows.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2llTGxTQmFHMm5zMklIQ21OMm4vTG1VVWliYXgyR2tmWExJTHhWNkxURVZmRGp2TG0xV3JtSWxyM3pXL2tSeXNpTWNkMjQ2SDZrNDBKNDVQQ0VxZDZHakNhTyt6clFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzY3Njc5CWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjIuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjYKRzVmWUcvaUNDM2dFdXFqWjhmV3AwQ0lWSzV3b0E1Ymd2Y29PZy91YktDV0FqWFVHbmlRd05MRGczZGtPbCswSVpmU0lEOUlDK1QyWEtOTHhWQjgvQUE9PQo=",
+   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.2.6_Windows.exe"
   },
   "linux-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2llTGxTQmFHMnZEbXpPWllWWElLUHpYM0Mwblo0b2MzL0NVcC9zVENlUUwvZzQzYWltMUpNSmwxK2VObGQvRkw3bUV4QjU1ZzRUdXNxeGJXbnZYQ25YeFJnWkluT1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzY2NjY3CWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjIuNV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMi41Cm80RXdLRzEvMWJabFE5Q2w4dnRtZjRqME1PZExrNHVtWncxRmRiRmpDdjF3RlZLeEZHT3FHWTRKR25TTitJOHkzZXFjMVM0dzd6dUFnZFU0cUsyS0JRPT0K",
-   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.2.5_Linux.AppImage"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2llTGxTQmFHMmphY2pMZFFtMjlxSkhmYTR6c0FEcTJYdWViMmNISTlCZkRiM2Z2QjZBWjZhUVhaRS96cE8zNjhmbGVUK1FGSjBvTzlLc0tHdnlneUg1K25mZGVUVXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzY3NTgwCWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjIuNl9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMi42CkhodDltcXd5Q0tZbnNGZVBXNXZQUldkbEJrdnJybUkxSG52RmY3UWtVWXM5TnRzYnl5ZnpvM0dQVllTdXFSYlArcGJGZzZ5ZzVXZjVMc1BVVGs2QURBPT0K",
+   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.2.6_Linux.AppImage"
   }
  }
 }
