@@ -1,0 +1,15 @@
+{
+ "version": "0.1.0",
+ "notes": "Primeira vers\u00e3o do programa de PC: pasta do cliente, mapa de fundo, bases oficiais e atualiza\u00e7\u00e3o autom\u00e1tica.",
+ "pub_date": "2026-12-08T19:48:14Z",
+ "platforms": {
+  "windows-x86_64": {
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2llTGxTQmFHMmgvbDRLSzZyN3NlQ1I3UDAzVU1GQ3ZlL0wyQU02SEdLa0VZcVprYjAvWTNFTkR5ZCtvT3ZtaHVQRGtjWm42QnJ2cW1iclpVSkNzSU5vdXhNVDNiandZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU5Mjk0CWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAKd25ScFhOZGtwUFVRRGZ6ZjF4VllTSEVjam8xODh6THc3NjZQU05Sc0habmdlMUJBeWlGeUh6RkljZDZmU2lzZVhsYnZKUjBzallSMEx2ZG8rK1VtQnc9PQo=",
+   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.1.0_Windows.exe"
+  },
+  "linux-x86_64": {
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2llTGxTQmFHMmlidEVtVnhLcFo0WTI1QkRDQXNhVm9zSjhpZEpoUW8zUW9jOUNaRUxnSEVyaDE5eEdPUjFCci9VdzM5VjlySTh3TTVkeTFxeDJWOVRDNHU0a09ZUFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU5MjA0CWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjEuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS4wClNGdE1LUm1WTUJTYzFxeHhVd1dETWJ0eldBclZIMjdJZWhVOHJhaS81aWxqMnBOTVpBZGovb2tIczVwd3dVNTZtV2xMZEZvRGQ1RU9XTXZKMFhHYkN3PT0K",
+   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.1.0_Linux.AppImage"
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "versao": 1,
+ "_obs": "Fontes das bases oficiais. 'wfs' é consultado na hora para a área do CAR; 'zip' é baixado inteiro uma vez por mês e guardado só o recorte do MATOPIBA.",
+ "recorte": [
+  -51.2,
+  -18.6,
+  -37.2,
+  -0.9
+ ],
+ "bases": [
+  {
+   "tabela": "bioma",
+   "rotulo": "Biomas (IBGE 1:250 mil)",
+   "zip": "https://geoftp.ibge.gov.br/informacoes_ambientais/estudos_ambientais/biomas/vetores/Biomas_250mil.zip"
+  },
+  {
+   "tabela": "prodes_amazonia",
+   "rotulo": "PRODES Amazônia (incremento anual)",
+   "wfs": "https://terrabrasilis.dpi.inpe.br/geoserver/prodes-legal-amz/ows",
+   "camada": "prodes-legal-amz:yearly_deforestation"
+  },
+  {
+   "tabela": "prodes_cerrado",
+   "rotulo": "PRODES Cerrado (incremento anual)",
+   "wfs": "https://terrabrasilis.dpi.inpe.br/geoserver/prodes-cerrado-nb/ows",
+   "camada": "prodes-cerrado-nb:yearly_deforestation"
+  },
+  {
+   "tabela": "prodes_caatinga",
+   "rotulo": "PRODES Caatinga (incremento anual)",
+   "wfs": "https://terrabrasilis.dpi.inpe.br/geoserver/prodes-caatinga-nb/ows",
+   "camada": "prodes-caatinga-nb:yearly_deforestation"
+  },
+  {
+   "tabela": "prodes_mata_atlantica",
+   "rotulo": "PRODES Mata Atlântica (incremento anual)",
+   "wfs": "https://terrabrasilis.dpi.inpe.br/geoserver/prodes-mata-atlantica-nb/ows",
+   "camada": "prodes-mata-atlantica-nb:yearly_deforestation"
+  },
+  {
+   "tabela": "deter_amazonia",
+   "rotulo": "DETER Amazônia (alertas)",
+   "wfs": "https://terrabrasilis.dpi.inpe.br/geoserver/deter-amz/ows",
+   "camada": "deter-amz:deter_amz"
+  },
+  {
+   "tabela": "deter_cerrado",
+   "rotulo": "DETER Cerrado (alertas)",
+   "wfs": "https://terrabrasilis.dpi.inpe.br/geoserver/deter-cerrado-nb/ows",
+   "camada": "deter-cerrado-nb:deter_cerrado"
+  },
+  {
+   "tabela": "embargos_ibama",
+   "rotulo": "Embargos IBAMA",
+   "zip": "https://pamgia.ibama.gov.br/geoservicos/arquivos/adm_embargo_ibama_a.shp.zip"
+  },
+  {
+   "tabela": "embargos_icmbio",
+   "rotulo": "Embargos ICMBio",
+   "zip": "https://www.gov.br/icmbio/pt-br/assuntos/dados_geoespaciais/mapa-tematico-e-dados-geoestatisticos-das-unidades-de-conservacao-federais/embargos_icmbio.zip"
+  },
+  {
+   "tabela": "terras_indigenas",
+   "rotulo": "Terras Indígenas (FUNAI)",
+   "wfs": "https://geoserver.funai.gov.br/geoserver/Funai/ows",
+   "camada": "Funai:tis_poligonais"
+  },
+  {
+   "tabela": "unidades_conservacao",
+   "rotulo": "Unidades de Conservação (CNUC/MMA)",
+   "zip": "https://dados.mma.gov.br/dataset/unidadesdeconservacao/resource/limites_ucs.zip"
+  },
+  {
+   "tabela": "quilombolas",
+   "rotulo": "Territórios Quilombolas (INCRA)",
+   "zip": "https://certificacao.incra.gov.br/csv_shp/zip/%C3%81reas%20de%20Quilombolas.zip"
+  },
+  {
+   "tabela": "assentamentos",
+   "rotulo": "Assentamentos (INCRA)",
+   "zip": "https://certificacao.incra.gov.br/csv_shp/zip/Assentamento%20Brasil.zip"
+  },
+  {
+   "tabela": "florestas_publicas",
+   "rotulo": "Florestas Públicas (CNFP/SFB)",
+   "zip": "https://www.gov.br/florestal/pt-br/assuntos/cadastro-nacional-de-florestas-publicas/cnfp_2022.zip"
+  }
+ ]
+}
