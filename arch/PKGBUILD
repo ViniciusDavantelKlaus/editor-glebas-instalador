@@ -1,0 +1,16 @@
+# Pacote para Arch Linux (e derivados, como Omarchy). Usa o WebKitGTK do próprio sistema.
+# Instalar:  makepkg -si   (dentro desta pasta)
+pkgname=editor-glebas-bin
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Editor de Glebas: desenho de glebas a partir do CAR"
+arch=('x86_64')
+url="https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador"
+license=('custom')
+depends=('webkit2gtk-4.1' 'gtk3')
+source=("editor-glebas-${pkgver}.deb::https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_${pkgver}_Linux.deb")
+sha256sums=('e4b2ff9cfcd2e7928caa3ee54f0f28084450982b4c504270fe3f4cfbd56dc5d5')
+
+package() {
+  bsdtar -xf data.tar.* -C "$pkgdir"
+}
