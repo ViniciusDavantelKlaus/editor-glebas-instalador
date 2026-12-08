@@ -1,15 +1,15 @@
 {
- "version": "0.2.3",
- "notes": "Corrige o erro 'duplicate column name' nas bases oficiais e o aviso 'Montando o recorte das bases' que ficava preso na tela quando dava erro.",
- "pub_date": "2026-12-08T21:17:26Z",
+ "version": "0.2.4",
+ "notes": "Mapa mais leve (camadas pesadas simplificadas s\u00f3 no desenho), bases oficiais consultadas todas ao mesmo tempo, base com erro n\u00e3o aparece como consultada, abre CSV de coordenadas e arquivo com um pol\u00edgono s\u00f3 como im\u00f3vel.",
+ "pub_date": "2026-12-08T21:39:37Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2llTGxTQmFHMm9Wd1pUTSthZ05rb0FsOVQ4enFJU2JmWFA1clkwNm5aelowRzBNUUJKa3A0UE1lTkVnSXg0ZjJKZUtRUEIvWTUySkYyVlYvNXV0dUhvbUFPZ1FzV1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzY0NjQ2CWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjIuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjMKM1RreXRmSjZEMzBQOVVjYzhTOWI0QldJbTBsdDF1K0xubXpHR0ZVOFgyYm9aa0RaLzhUT1E0N0lFZWFsbTlVTE9TaC9zd25EUTVMRnZraUtYd00zQkE9PQo=",
-   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.2.3_Windows.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2llTGxTQmFHMmc0c0FFNVFFd1VuQUV4L0lKQkJTd29PRFJpc0JlVmllZVgrMmc0b2VVWkl0MC9HWU9oLytmbHpGaWVzQ25XMDBoMmVHQlEvNGRCaC9tZzdHTDN0a3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzY1OTc3CWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjIuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjQKYXNLUUVCSG9rUEJINVliQlI5azRsSGE0TXlQQmxsMkhHNmxNdEowNnhVWmlKTGduYS9JS281d0NsR2pGT0tJOW1BVjNhYXFId1VXZGw2Y09UZk1sQ1E9PQo=",
+   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.2.4_Windows.exe"
   },
   "linux-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2llTGxTQmFHMmtyWThQWGFhWVNBV25RdHFLZlBEK2wxUGU3TUhES0F5WmlNVU1JNk1xMkxRR2lZeFFjQXc3dkpvSEw1alY3M2xlekxOSlFVZXE5aXJlSkoxSU1teEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzY0NTU0CWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjIuM19hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMi4zCnZWYTd3bVd6aXNUUkdmZGROTTA3d29hdVphTnZpMzM0eHV6RkhpdzB2WU5xR29pZElFbVZybTQwZWw0M1oyRUNiUFYrN0VpelQ3RjI4YjUyM2VqVENnPT0K",
-   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.2.3_Linux.AppImage"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2llTGxTQmFHMmhKbW5CaDRJNUVFdUl2MTVnVGZtdUtzM3NZQjM1TERSOWVETWo4ZUgrWmttbzF1OXpHSTBzb0NaWHhZRVRXTUtkNXp5dUF6Qlg2T2puMHVBQVlmdEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzY1ODg1CWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjIuNF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMi40CnQ2WjBCYldxcWpVSGxDUSswT0VYeFU5RlIzQ0VkbkFxVWh2N2ZlaWZ4TGV2Y3NZZXpHd1F6REpCNmtOWDJnQU9aTG85b3pxQ2N1SGJOTW9aK2VmS0JRPT0K",
+   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.2.4_Linux.AppImage"
   }
  }
 }
