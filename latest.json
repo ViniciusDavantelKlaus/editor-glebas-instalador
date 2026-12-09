@@ -1,15 +1,15 @@
 {
- "version": "0.2.7",
- "notes": "Corrige o 'Erro no c\u00e1lculo: Unable to find segment\u2026 SweepLine': os cortes tentam de novo com as coordenadas arredondadas. Arrastar e soltar no mapa: pasta da fazenda, CAR (KML, KMZ, zip), CSV ou os arquivos do shapefile.",
- "pub_date": "2026-12-09T12:18:54Z",
+ "version": "0.2.8",
+ "notes": "Abre o CAR baixado em shapefile do SICAR (zip com um zip por tema), tamb\u00e9m descompactado na pasta da fazenda. Marcadores em multiponto n\u00e3o d\u00e3o mais erro. Bases (PRODES, UC, TI...) ficam s\u00f3 com o peda\u00e7o perto do im\u00f3vel (~1 km), deixando o mapa mais leve.",
+ "pub_date": "2026-12-09T12:34:47Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2llTGxTQmFHMnFGT0FhRU1MekxZem5LTjJqZ3ZyM0JPYUJjS1pzR2NkdGszRkl5VUMzdEhvVFEyUUw4VUVtc1BkVFY5aTZEa0J0a2hwSEpaY0cvMmhaaUU1MEQzWFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE4NzM0CWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjIuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjcKT2VxL0ZUNGVYTDhYMXVWclI2VG4ra20wUnZ1TENuUi9rSkpHR205bDFqWTdHU3FkODM0bWVNZTMxR3lkSVJ3OEx2VXhMM1pXa3plSytDWWlkUWlrQUE9PQo=",
-   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.2.7_Windows.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2llTGxTQmFHMmc4eEV4ZWFQT0x0TWpNcy9mM3EvZnJZUVNkSkNSVHk0V1J1WSsrc1FoVU8yY2NNejBOQ01laGhHSlpxaW5nSWQ0SEJRSm1INDFFTmQ3SVZlNFBua2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE5Njg3CWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjIuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjgKVUlNRzV5MU9oQjY4VEdKeHNnYVVoNWZIQndRNHpXNE9VNk0rdWNNeVB4UVRtT0Jodm9Xc2NBNGxKL2NvOUJkV0ZpZ05iTzlGWnJEdHJLSmlTOUdxQXc9PQo=",
+   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.2.8_Windows.exe"
   },
   "linux-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2llTGxTQmFHMnNqdVhaUG8rK3VtdTVqdGdQbG5wRDdweW9BbUFJMllzR0JJai80dWRqdG5PUUp0NkoyRmtIeDNLUXNnZEJxZnpNVDR1Z09WbC9SS1Fiald2SXpNVVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE4NjExCWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjIuN19hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMi43ClB6WFFxRUpVRHVxM1EzT05PbUFNOUxwZURiN0JCdTFjR3B4aDR3QVR1aCswL2FxVExTNlcybnpXQ3ZwZjNoTjV0S0x4QjYyZXFmcmtSY2dKcHRTWEF3PT0K",
-   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.2.7_Linux.AppImage"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2llTGxTQmFHMm1Hbm1ndkRndGV0YWM0NlBpU215cThKOEI4WTMwa3N3YmpUTHRmZkxPdmRoWTM0NHdxbVBjbUlEUGFLeVZlTG5idElkd1Y4b0w5OGRybWtRTkNKM0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODE5NTgyCWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjIuOF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMi44CmY0TXZFUnRlZEJVOGcvRjR2WWd5NldWMG84VlR5RlhQQVp3MHhKZkQ3MUNXUTJVa3gvM1ZXUC9oQWdQRU41UlZSM1lyMVhRb1RBTXkvdEs5cHdpSEFnPT0K",
+   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.2.8_Linux.AppImage"
   }
  }
 }
