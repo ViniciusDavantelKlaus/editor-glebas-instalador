@@ -1,5 +1,5 @@
 {
- "versao": 2,
+ "versao": 3,
  "_obs": "Fontes das bases oficiais. 'wfs' e 'arcgis' são consultados na hora só na área do CAR e guardados para uso sem internet; 'zip' é baixado inteiro uma vez por mês (recorte do MATOPIBA). A versão publicada no repositório de instaladores substitui esta se tiver 'versao' maior.",
  "recorte": [
   -51.2,
@@ -29,13 +29,15 @@
    "tabela": "prodes_caatinga",
    "rotulo": "PRODES Caatinga (incremento anual)",
    "wfs": "https://terrabrasilis.dpi.inpe.br/geoserver/prodes-caatinga-nb/ows",
-   "camada": "prodes-caatinga-nb:yearly_deforestation"
+   "camada": "prodes-caatinga-nb:yearly_deforestation",
+   "bioma": "caatinga"
   },
   {
    "tabela": "prodes_mata_atlantica",
    "rotulo": "PRODES Mata Atlântica (incremento anual)",
    "wfs": "https://terrabrasilis.dpi.inpe.br/geoserver/prodes-mata-atlantica-nb/ows",
-   "camada": "prodes-mata-atlantica-nb:yearly_deforestation"
+   "camada": "prodes-mata-atlantica-nb:yearly_deforestation",
+   "bioma": "atl"
   },
   {
    "tabela": "deter_amazonia",
