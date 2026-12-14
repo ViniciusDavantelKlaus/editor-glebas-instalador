@@ -10,7 +10,7 @@ echo "Baixando o Editor de Glebas $V…"
 curl -fL --progress-bar -o "$DIR/Editor-de-Glebas.AppImage.novo" "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_${V}_Linux.AppImage"
 mv "$DIR/Editor-de-Glebas.AppImage.novo" "$DIR/Editor-de-Glebas.AppImage"
 chmod +x "$DIR/Editor-de-Glebas.AppImage"
-curl -fsSL -o "$HOME/.local/share/icons/hicolor/256x256/apps/editor-glebas.png" "$RAW/arquivos/icone.png"
+curl -fsSL -o "$HOME/.local/share/icons/hicolor/256x256/apps/editor-glebas.png" "$RAW/icone.png" || true
 cat > "$HOME/.local/share/applications/editor-glebas.desktop" <<DESK
 [Desktop Entry]
 Type=Application
