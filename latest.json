@@ -1,15 +1,15 @@
 {
- "version": "0.2.14",
- "notes": "Divisas entre glebas com os mesmos v\u00e9rtices (sem ponto solto); bot\u00e3o Marcar mata removido",
- "pub_date": "2026-12-09T17:31:06Z",
+ "version": "0.3.0",
+ "notes": "Visual novo: trilho de etapas \u00e0 esquerda, \u00e1rea da proposta gerada ao digitar os hectares, menu ao clicar na gleba (editar v\u00e9rtices, mover, faca, KML), edi\u00e7\u00e3o de v\u00e9rtices corrigida e recorte autom\u00e1tico quando encosta na vizinha.",
+ "pub_date": "2026-12-14T18:56:50Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2llTGxTQmFHMnA0Y3I1eng1LzBUTTdSNVRoZmRlZFNzME5zRkJCbUhXTXJCeEhzWHhjZTNXYUdicnNYUVM3OHRmZ3pvZS9wTG83M0tjWFdEc1RXQWhrTUI4Y05LYUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM3NDY2CWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjIuMTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xNAp2WDk2UWI5Mk1xeWcrNnlXY25aVWoyMmFTeEJVWU13b2dyUEJod2tmTHdZeXVmQUxRdEsvckdxVDlQV0l6VlFVWG0rc3N1NjVCRmRSY05XNFd4R25BZz09Cg==",
-   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.2.14_Windows.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS0xUcXlXWStWTWZtMXMxMTliZEJYVWNaem5RTUpza0dRM2hOTE0vMENLQ0FUNEhYT2l3MmN2MzNKWWt3Z1Z1SUt6aGJhWUphUW1vMlltVkJXQ1ZLWDNINjZUL0EwK1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc0NjEwCWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjAKTFg4U0hGVTNwV0lmeFVVREJ2elJXakZxRlEzbXhHY0Q5b0dPQjd2WllBU3lsaXJIMVNobnViaVJTV2xrcjlkblphQ3NJK1lSa0VFS1pKZ0RhRXVmQnc9PQo=",
+   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.3.0_Windows.exe"
   },
   "linux-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR2llTGxTQmFHMmk1RThBMFNEREN4UjNqT093bXBLdDVKTm1ZdDU3Umc2WnBoT21WYk9OTzVvYjAwanE3R3JvSEFTbnJKNENiZExyZ3N1ZSthL2F0bnYyQytmbk9TVXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM3MzU0CWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjIuMTRfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjIuMTQKd0piOENoakpyUmpRZkgzVFZEYnNaQlp6c1FRT2QxYUtTOFN5SmtudS96RTdMb3pkWStoaXl3MGxUSU9WK1BLcGpraVJrYUF2N3NvaUk1NU5oaWh0Q3c9PQo=",
-   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.2.14_Linux.AppImage"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS0xUcXlXWStWTVVqNjRrTFdYMXFGc29QdXpkdkNyRkRET2cxU1Y1K2xSZUwyK0NmaEY4RndBdHo0MUFieGN3UHJTVkJJdVB4OWNzbGUvOS9DbUNNblMzV3JBZTJqUkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc0NDYyCWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjMuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMy4wCkl2MWJHblV4bDdJUzBjbXBCYklwU0o0SVFJcmxXaURwaHUrU01rS096dXR0Mnl4MFExVzdqVUQxZ3FpNUtxR3A2ZEk2NEVvMDdra2FOYVgvN1V4dENBPT0K",
+   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.3.0_Linux.AppImage"
   }
  }
 }
