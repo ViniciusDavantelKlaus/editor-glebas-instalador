@@ -1,15 +1,15 @@
 {
- "version": "0.3.2",
- "notes": "Camada de teste Estradas OSM (beta) no seletor de camadas do mapa; tirada a imagem pr\u00f3pria (o mapa j\u00e1 tem sat\u00e9lite).",
- "pub_date": "2026-12-14T19:48:31Z",
+ "version": "0.3.3",
+ "notes": "Estradas OSM (beta): pedido identificado, mais servidores e nova tentativa quando o servidor est\u00e1 cheio.",
+ "pub_date": "2026-12-14T20:11:19Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS0xUcXlXWStWTWNIcE1TVEJSd1NkNkRvN3FNVmI0YlNycU5FMHFIS0VFazJod2w5cmltcjdHZzhXcDBqVFJwM0ZDODdDMVByZlREcW9Pd3REYkQvMWlGbFlZdUlpRndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc3NzExCWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjMuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjIKNGNmcWgxa05IS2VvK09JMlFGL3pSekdBS1oweC9pTS9aR3ZNczdOSzVzSXUwZUNoTXk1TVZDdFlvU05JMFNWblBqb1A2RThhTUJwb0Y5UkNSVVFjQmc9PQo=",
-   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.3.2_Windows.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS0xUcXlXWStWTVRpNmlHR0JBdlZlR3JpdU9yM0drZUUyQWd4QXJCdHQrRnRHRFRCUnNCK3NnMVU3T2VjU01UOWJZYlREOUtuWTNrM2kzUExWcDFHMElaWHA2ajZsZmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc5MDc5CWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjMuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjMKNzUxTHQxdllPSmJ4KzFyYStZRWRMQXlTS1VhbXF5dGZIZjE0YVljSGxtc0tPcEgybXdSL0I0SUplQ1kvNmlIdjlpaURVTC9pT2EwdGhCMjF5aTFHQnc9PQo=",
+   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.3.3_Windows.exe"
   },
   "linux-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS0xUcXlXWStWTWI2MndVUVBrT0p1ajdMaUhyWDkrQVdDUWxyYzdZdElUV2xyUFRvUUJLRVFyMzZiNGdmRWNlbGRreVdPTVErVTV1Z200TENsaWpLRms0R3pXdjZkNWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc3NTQxCWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjMuMl9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMy4yCkNoNnBEUTNzVGJjMXpETVg2VFBJS2MydXN0bW5aSGo3OStyUlhKdG5KOTA3UW1YKzNsa3pabWdmdTNKT0x2UElMK1pBQ3RMWGdiTDFHaVZVekgvRUJnPT0K",
-   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.3.2_Linux.AppImage"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS0xUcXlXWStWTWEvNzd1czhNZEU4Z3pDcFdYT3ZEMU9aTDhWMHFJdWI3RjhlWjlCaGZtaGhIaCtEaHJZbVdFR21ML3RPNU02QXVqK0ZTR0lDMC9qRGpvaWFQa2F5SkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc4OTUyCWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjMuM19hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMy4zCkowbENJVWZ3ZG9RUFphdE52L1QycDB6dU90a05IcW9ZWmh6cTRFV0ZlQ1MrdnU0NDNDd2laSWRsejQ2cCtUdnhlY0RGUzBDSUVoVXFxajlhVmtOZUR3PT0K",
+   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.3.3_Linux.AppImage"
   }
  }
 }
