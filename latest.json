@@ -1,15 +1,15 @@
 {
- "version": "0.4.0",
- "notes": "Cadastro de clientes: fichas, fazendas, propostas antigas, avisos de CAR desatualizado e proposta vencida, ligar/desligar propostas no corte e exportar a pasta do cliente em .zip",
- "pub_date": "2026-12-15T14:04:57Z",
+ "version": "0.4.1",
+ "notes": "Abrir de novo a mesma fazenda (outra proposta) n\u00e3o busca as bases oficiais outra vez",
+ "pub_date": "2026-12-15T14:40:35Z",
  "platforms": {
   "windows-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS0xUcXlXWStWTWZHRXJHUVBWTGo3OWJHbUNpNnJaQkExMUQ0SzdnYys1dW95WkxVSWVPSGhNYWhndndOditCUTlRVVJOYW1CTUIxdEdERzdWWWhKTDdHTlZmRDJPaHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQzNDk3CWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjAKbHROREROTVdyR1djaVNtNmk4VlFwcGF0VWYwMXRVcSsvbzc3eXhQQnVmWjRKOFpDaFRCQVhNallkajlNc28rUDdhMGwzemV3RGtpOXArSFNVOWJXQlE9PQo=",
-   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.4.0_Windows.exe"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS0xUcXlXWStWTWFhSUxBOHVpWjFXekdQc1ZDMHFUTkRjcllyaHJKOVc1MUdoZWlpM2dUeGFrL2RsRHFWSDJ2YjBtVkN6RkZkRzBYWUlQWXA5eGloSnNIWDhzdkJTNlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ1NjM1CWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjQuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjEKaFh6NGYwejUxOFc2WFJaUmRGMGU5emk1Vll3YjE4VFNrNk9FQ1ZPSnJJQ3VhYzdTV2lXUGVXc1ViSEJ4RXN1bGJCT3RvZjBJRDdTNU5XVDYxejRKQWc9PQo=",
+   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.4.1_Windows.exe"
   },
   "linux-x86_64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS0xUcXlXWStWTVN6Tm1BaC9Td3BpMFRsaGxlNEwvVzJHMHZUVW5oakJLS0pybzdzVGxkcC9URjdaSEkrKzRoWW5iWjI3dU8vVlYwdVBVVTdxSW0vSVlkZlE4Rnd5R0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQzMzA2CWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjQuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuNC4wCjh2Zkh1Y3hLNUtDT3VpS091bEVaSng0ZjJHSVYvYWtySkVCdkNyekFPWjRQWjNQbjhuM1VhL1Avank2ZGc1SUFCcDEzUjNhZitVNkIvUEZMcWxGUkR3PT0K",
-   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.4.0_Linux.AppImage"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTS0xUcXlXWStWTWFGWjJPWmN3N2pRU0tJcnhwN2NZQmRlU09idHBWN0kxN1o5WU84TTcrcCt6UXYzbDd3THNnQWxkSXpLK2R1ajF2eEhUYnB6V3VROWhvWlpoSlJPZkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ1NTA2CWZpbGU6RWRpdG9yIGRlIEdsZWJhc18wLjQuMV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuNC4xCm03UjBKSzlOYzVvZFEzWHJ6aXIwTzRvZHlIWk1ReGZJeXgySnJhb2ZXU3FMZEFHS0dINVlWOUdEbXNKODFRMS9Mb0h1bzBjeHJaU2M3RFdRUytQRkFBPT0K",
+   "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.4.1_Linux.AppImage"
   }
  }
 }
