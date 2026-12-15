@@ -1,11 +1,11 @@
 {
- "versao": "0.4.0",
+ "versao": "0.4.1",
  "windows": {
-  "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.4.0_Windows.exe",
-  "sha256": "49afa45ee6957522cbe73341640e58eeda8b8a4459e75b4d05000514c8c94e11"
+  "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.4.1_Windows.exe",
+  "sha256": "e076bd90a98bc12f63dc47b5e2543ccaa70c4142b2a8d32146abc60442a4653e"
  },
  "linux": {
-  "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.4.0_Linux.AppImage",
-  "sha256": "e6b32133f1503b558f92886e19458fd76e4177dca5ddfedfc9b63f2f94586f6b"
+  "url": "https://github.com/ViniciusDavantelKlaus/editor-glebas-instalador/raw/main/arquivos/Editor-de-Glebas_0.4.1_Linux.AppImage",
+  "sha256": "1344a4a681d1de4c1cf3372c037d21c834526b00eefd434ffeccd50bdda1b4c6"
  }
 }
